@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.MyTimer" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowBackground">#01053D</item>
+
+    </style>
+
+    <style name="Theme.MyTimer" parent="Base.Theme.MyTimer" />
+
+</resources>
